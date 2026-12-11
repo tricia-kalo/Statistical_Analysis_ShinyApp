@@ -2,8 +2,8 @@
 ## 1. Load data
 Upload a CSV file:
   Column 1: Samples names
-  Column 2: Groups of samples (traited vs untraited)
-  Column 3 to number of column: features (ex: gene, protein, etc.)
+  Column 2: Groups of samples (e.g.: Female vs Male)
+  Column 3 to number of columns: features (ex: gene, protein, etc.)
   
   <img width="729" height="278" alt="image" src="https://github.com/user-attachments/assets/2b8df39a-d3d8-491c-81a1-a8046db40ada" />
 
