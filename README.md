@@ -22,4 +22,6 @@ Do Pearson or Spearman correlation between 2 features or more.
 
 
 ## 5. Data Visualization
-Visualize a feature on boxlot, violinplot, histogram, etc.
+Visualize a feature on boxlot, violinplot, histogram, etc. with possibilities to download and save this figure as PDF or PNG file
+<img width="453" height="349" alt="image" src="https://github.com/user-attachments/assets/e4be8cd8-5306-4de8-ae67-243d305b4ef6" />
+
